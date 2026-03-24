@@ -1,0 +1,336 @@
+{
+  "test_summary": {
+    "total": 45,
+    "passed": 45,
+    "failed": 0
+  },
+  "test_coverage": {
+    "overall": "86%",
+    "pet_wash_module": "37% (主要缺失: display_plan 函数)",
+    "countdown_module": "96%",
+    "main_api": "73% (主要缺失: 异步任务状态查询和异常处理分支)"
+  },
+  "test_results": [
+    {
+      "test_name": "test_cat_wash_steps",
+      "module": "宠物清洗模块",
+      "description": "测试猫咪清洗步骤",
+      "status": "passed",
+      "details": "测试猫咪清洗步骤 - 测试通过"
+    },
+    {
+      "test_name": "test_dog_wash_steps",
+      "module": "宠物清洗模块",
+      "description": "测试狗狗清洗步骤",
+      "status": "passed",
+      "details": "测试狗狗清洗步骤 - 测试通过"
+    },
+    {
+      "test_name": "test_small_pet_wash_steps",
+      "module": "宠物清洗模块",
+      "description": "测试小型宠物清洗步骤",
+      "status": "passed",
+      "details": "测试小型宠物清洗步骤 - 测试通过"
+    },
+    {
+      "test_name": "test_cat_duration_range",
+      "module": "宠物清洗模块",
+      "description": "测试猫咪清洗时长范围",
+      "status": "passed",
+      "details": "测试猫咪清洗时长范围 - 测试通过"
+    },
+    {
+      "test_name": "test_dog_duration_range",
+      "module": "宠物清洗模块",
+      "description": "测试狗狗清洗时长范围",
+      "status": "passed",
+      "details": "测试狗狗清洗时长范围 - 测试通过"
+    },
+    {
+      "test_name": "test_small_pet_duration_range",
+      "module": "宠物清洗模块",
+      "description": "测试小型宠物清洗时长范围",
+      "status": "passed",
+      "details": "测试小型宠物清洗时长范围 - 测试通过"
+    },
+    {
+      "test_name": "test_cat_tips",
+      "module": "宠物清洗模块",
+      "description": "测试猫咪温馨提示",
+      "status": "passed",
+      "details": "测试猫咪温馨提示 - 测试通过"
+    },
+    {
+      "test_name": "test_dog_tips",
+      "module": "宠物清洗模块",
+      "description": "测试狗狗温馨提示",
+      "status": "passed",
+      "details": "测试狗狗温馨提示 - 测试通过"
+    },
+    {
+      "test_name": "test_small_pet_tips",
+      "module": "宠物清洗模块",
+      "description": "测试小型宠物温馨提示",
+      "status": "passed",
+      "details": "测试小型宠物温馨提示 - 测试通过"
+    },
+    {
+      "test_name": "test_generate_wash_plan_cat",
+      "module": "宠物清洗模块",
+      "description": "测试生成猫咪完整清洗方案",
+      "status": "passed",
+      "details": "测试生成猫咪完整清洗方案 - 测试通过"
+    },
+    {
+      "test_name": "test_generate_wash_plan_dog",
+      "module": "宠物清洗模块",
+      "description": "测试生成狗狗完整清洗方案",
+      "status": "passed",
+      "details": "测试生成狗狗完整清洗方案 - 测试通过"
+    },
+    {
+      "test_name": "test_generate_wash_plan_small_pet",
+      "module": "宠物清洗模块",
+      "description": "测试生成小型宠物完整清洗方案",
+      "status": "passed",
+      "details": "测试生成小型宠物完整清洗方案 - 测试通过"
+    },
+    {
+      "test_name": "test_invalid_pet_type_steps",
+      "module": "宠物清洗模块",
+      "description": "测试无效宠物类型的步骤返回",
+      "status": "passed",
+      "details": "测试无效宠物类型的步骤返回 - 测试通过"
+    },
+    {
+      "test_name": "test_invalid_pet_type_duration",
+      "module": "宠物清洗模块",
+      "description": "测试无效宠物类型的时长返回",
+      "status": "passed",
+      "details": "测试无效宠物类型的时长返回 - 测试通过"
+    },
+    {
+      "test_name": "test_invalid_pet_type_tips",
+      "module": "宠物清洗模块",
+      "description": "测试无效宠物类型的提示返回",
+      "status": "passed",
+      "details": "测试无效宠物类型的提示返回 - 测试通过"
+    },
+    {
+      "test_name": "test_invalid_pet_type_plan",
+      "module": "宠物清洗模块",
+      "description": "测试无效宠物类型的完整方案",
+      "status": "passed",
+      "details": "测试无效宠物类型的完整方案 - 测试通过"
+    },
+    {
+      "test_name": "test_normal_countdown",
+      "module": "倒计时模块",
+      "description": "测试正常倒计时功能",
+      "status": "passed",
+      "details": "测试正常倒计时功能 - 测试通过"
+    },
+    {
+      "test_name": "test_minimum_countdown",
+      "module": "倒计时模块",
+      "description": "测试最小值 1 秒倒计时",
+      "status": "passed",
+      "details": "测试最小值 1 秒倒计时 - 测试通过"
+    },
+    {
+      "test_name": "test_countdown_display",
+      "module": "倒计时模块",
+      "description": "测试倒计时显示内容",
+      "status": "passed",
+      "details": "测试倒计时显示内容 - 测试通过"
+    },
+    {
+      "test_name": "test_negative_number_input",
+      "module": "倒计时模块",
+      "description": "测试负数输入的错误处理",
+      "status": "passed",
+      "details": "测试负数输入的错误处理 - 测试通过"
+    },
+    {
+      "test_name": "test_zero_input",
+      "module": "倒计时模块",
+      "description": "测试 0 输入的错误处理",
+      "status": "passed",
+      "details": "测试 0 输入的错误处理 - 测试通过"
+    },
+    {
+      "test_name": "test_non_numeric_input",
+      "module": "倒计时模块",
+      "description": "测试非数字输入的错误处理",
+      "status": "passed",
+      "details": "测试非数字输入的错误处理 - 测试通过"
+    },
+    {
+      "test_name": "test_float_input",
+      "module": "倒计时模块",
+      "description": "测试小数输入的错误处理",
+      "status": "passed",
+      "details": "测试小数输入的错误处理 - 测试通过"
+    },
+    {
+      "test_name": "test_empty_input",
+      "module": "倒计时模块",
+      "description": "测试空输入的错误处理",
+      "status": "passed",
+      "details": "测试空输入的错误处理 - 测试通过"
+    },
+    {
+      "test_name": "test_whitespace_input",
+      "module": "倒计时模块",
+      "description": "测试空白字符输入的错误处理",
+      "status": "passed",
+      "details": "测试空白字符输入的错误处理 - 测试通过"
+    },
+    {
+      "test_name": "test_boundary_minimum",
+      "module": "倒计时模块",
+      "description": "测试边界值：最小值 1",
+      "status": "passed",
+      "details": "测试边界值：最小值 1 - 测试通过"
+    },
+    {
+      "test_name": "test_boundary_large_number",
+      "module": "倒计时模块",
+      "description": "测试较大数值",
+      "status": "passed",
+      "details": "测试较大数值 - 测试通过"
+    },
+    {
+      "test_name": "test_input_validation_logic",
+      "module": "倒计时模块",
+      "description": "测试输入验证逻辑",
+      "status": "passed",
+      "details": "测试输入验证逻辑 - 测试通过"
+    },
+    {
+      "test_name": "test_health_check",
+      "module": "API 接口测试",
+      "description": "测试健康检查接口",
+      "status": "passed",
+      "details": "测试健康检查接口 - 测试通过"
+    },
+    {
+      "test_name": "test_wash_plan_cat",
+      "module": "API 接口测试",
+      "description": "测试猫咪清洗方案 API",
+      "status": "passed",
+      "details": "测试猫咪清洗方案 API - 测试通过"
+    },
+    {
+      "test_name": "test_wash_plan_dog",
+      "module": "API 接口测试",
+      "description": "测试狗狗清洗方案 API",
+      "status": "passed",
+      "details": "测试狗狗清洗方案 API - 测试通过"
+    },
+    {
+      "test_name": "test_wash_plan_small_pet",
+      "module": "API 接口测试",
+      "description": "测试小型宠物清洗方案 API",
+      "status": "passed",
+      "details": "测试小型宠物清洗方案 API - 测试通过"
+    },
+    {
+      "test_name": "test_wash_plan_invalid_type",
+      "module": "API 接口测试",
+      "description": "测试无效宠物类型的错误处理",
+      "status": "passed",
+      "details": "测试无效宠物类型的错误处理 - 测试通过"
+    },
+    {
+      "test_name": "test_wash_plan_empty_type",
+      "module": "API 接口测试",
+      "description": "测试空宠物类型的错误处理",
+      "status": "passed",
+      "details": "测试空宠物类型的错误处理 - 测试通过"
+    },
+    {
+      "test_name": "test_wash_plan_missing_field",
+      "module": "API 接口测试",
+      "description": "测试缺少必要字段的错误处理",
+      "status": "passed",
+      "details": "测试缺少必要字段的错误处理 - 测试通过"
+    },
+    {
+      "test_name": "test_start_countdown",
+      "module": "API 接口测试",
+      "description": "测试启动倒计时 API",
+      "status": "passed",
+      "details": "测试启动倒计时 API - 测试通过"
+    },
+    {
+      "test_name": "test_start_countdown_minimum",
+      "module": "API 接口测试",
+      "description": "测试最小值 1 秒倒计时 API",
+      "status": "passed",
+      "details": "测试最小值 1 秒倒计时 API - 测试通过"
+    },
+    {
+      "test_name": "test_start_countdown_large_number",
+      "module": "API 接口测试",
+      "description": "测试较大数值倒计时 API",
+      "status": "passed",
+      "details": "测试较大数值倒计时 API - 测试通过"
+    },
+    {
+      "test_name": "test_start_countdown_zero",
+      "module": "API 接口测试",
+      "description": "测试 0 秒倒计时的错误处理",
+      "status": "passed",
+      "details": "测试 0 秒倒计时的错误处理 - 测试通过"
+    },
+    {
+      "test_name": "test_start_countdown_negative",
+      "module": "API 接口测试",
+      "description": "测试负数倒计时的错误处理",
+      "status": "passed",
+      "details": "测试负数倒计时的错误处理 - 测试通过"
+    },
+    {
+      "test_name": "test_start_countdown_invalid_type",
+      "module": "API 接口测试",
+      "description": "测试非数字类型的错误处理",
+      "status": "passed",
+      "details": "测试非数字类型的错误处理 - 测试通过"
+    },
+    {
+      "test_name": "test_get_countdown_status",
+      "module": "API 接口测试",
+      "description": "测试获取倒计时状态",
+      "status": "passed",
+      "details": "测试获取倒计时状态 - 测试通过"
+    },
+    {
+      "test_name": "test_get_countdown_invalid_task_id",
+      "module": "API 接口测试",
+      "description": "测试获取无效任务ID的状态",
+      "status": "passed",
+      "details": "测试获取无效任务ID的状态 - 测试通过"
+    },
+    {
+      "test_name": "test_multiple_wash_plans",
+      "module": "API 接口测试",
+      "description": "测试连续请求多个清洗方案",
+      "status": "passed",
+      "details": "测试连续请求多个清洗方案 - 测试通过"
+    },
+    {
+      "test_name": "test_api_response_format",
+      "module": "API 接口测试",
+      "description": "测试 API 响应格式是否符合 RESTful 规范",
+      "status": "passed",
+      "details": "测试 API 响应格式是否符合 RESTful 规范 - 测试通过"
+    }
+  ],
+  "timestamp": "2026-03-24T07:51:18.503807",
+  "test_environment": {
+    "platform": "win32",
+    "python_version": "3.10.5",
+    "pytest_version": "9.0.2"
+  }
+}
